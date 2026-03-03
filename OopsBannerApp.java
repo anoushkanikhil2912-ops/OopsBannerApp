@@ -1,17 +1,21 @@
 public class OopsBannerApp {
+    // Main method to run the banner display
     public static void main(String[] args) {
-        // Step 1: Declare and initialize the array in a single statement using String.join()
-        String[] banner = {
-            String.join(" ", "  *****  ", "  *****  ", "*******  ", "  *****  "),
-            String.join(" ", " *     * ", " *     * ", "*      * ", " *     * "),
-            String.join(" ", "*       *", "*       *", "*      * ", " *       "),
-            String.join(" ", "*       *", "*       *", "*******  ", "  *****  "),
-            String.join(" ", "*       *", "*       *", "*        ", "       * "),
-            String.join(" ", " *     * ", " *     * ", "*        ", " *     * "),
-            String.join(" ", "  *****  ", "  *****  ", "*        ", "  *****  ")
+        // Define String Array variable to hold the OOPS banner lines
+        // Each line represents a row in the banner for the letters O, O, P, S
+        String[] lines = {
+            String.join(" ", " ***  ", " ***  ", "*****  ", " **** "),
+            String.join(" ", "*   * ", "*   * ", "*    * ", "*      "),
+            String.join(" ", "*   * ", "*   * ", "*    * ", "*      "),
+            String.join(" ", "*   * ", "*   * ", "*****  ", " ****  "),
+            String.join(" ", "*   * ", "*   * ", "*      ", "     * "),
+            String.join(" ", "*   * ", "*   * ", "*      ", "*    * "),
+            String.join(" ", " ***  ", " ***  ", "*      ", " ****  ")
         };
-        // Step 2: Use enhanced for loop to print each line
-        for (String line : banner) {
+
+        // Use a loop to print each line of the banner to create the
+        // visual effect for the message "OOPS"
+        for (String line : lines) {
             System.out.println(line);
         }
     }
